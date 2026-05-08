@@ -1,0 +1,123 @@
+# ============================
+# Dependencias
+# ============================
+/node_modules
+/vendor
+
+# ============================
+# Laravel - cache, build, storage
+# ============================
+/public/hot
+/public/storage
+/storage/*.key
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/bootstrap/cache/*.php
+.phpunit.result.cache
+
+# ============================
+# Variaveis de ambiente / SEGREDOS
+# ============================
+.env
+.env.*
+!.env.example
+.env.backup
+.env.local
+.env.production
+.env.staging
+
+# ============================
+# Dumps de banco de dados
+# ============================
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+bd.sql
+
+# ============================
+# Chaves, certificados, credenciais
+# ============================
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.pub
+id_dsa
+id_ecdsa
+id_ed25519
+*.gpg
+*.asc
+secrets.json
+credentials.json
+auth.json
+oauth-private.key
+oauth-public.key
+
+# ============================
+# Logs e backups
+# ============================
+*.log
+npm-debug.log
+yarn-error.log
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# ============================
+# IDEs e editores
+# ============================
+/.idea
+/.vscode
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+.buildpath
+
+# ============================
+# Sistema operacional (lixo)
+# ============================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+__MACOSX/
+__MACOSX
+
+# ============================
+# Docker / dev local
+# ============================
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+.vagrant/
+
+# ============================
+# Misc
+# ============================
+*.tar
+*.tar.gz
+*.zip
+*.rar
+*.7z
+coverage/
+.nyc_output/

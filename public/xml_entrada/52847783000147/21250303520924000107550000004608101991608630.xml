@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00"><NFe xmlns="http://www.portalfiscal.inf.br/nfe"><infNFe Id="NFe21250303520924000107550000004608101991608630" versao="4.00"><ide><cUF>21</cUF><cNF>99160863</cNF><natOp>VENDA DE MERCADORIA, ADQUIRIDA OU RECEBIDA DE TERCEIROS, SUJ</natOp><mod>55</mod><serie>0</serie><nNF>460810</nNF><dhEmi>2025-03-28T10:21:27-03:00</dhEmi><dhSaiEnt>2025-03-28T10:21:27-03:00</dhSaiEnt><tpNF>1</tpNF><idDest>1</idDest><cMunFG>2105302</cMunFG><tpImp>1</tpImp><tpEmis>1</tpEmis><cDV>0</cDV><tpAmb>1</tpAmb><finNFe>1</finNFe><indFinal>0</indFinal><indPres>0</indPres><procEmi>0</procEmi><verProc>GMCore</verProc></ide><emit><CNPJ>03520924000107</CNPJ><xNome>INVICTA-PROD FARMACEUTICOS LTD</xNome><xFant>INVICTA</xFant><enderEmit><xLgr>BR 010</xLgr><nro>510</nro><xBairro>ENTROCAMENTO</xBairro><cMun>2105302</cMun><xMun>IMPERATRIZ</xMun><UF>MA</UF><CEP>65913460</CEP><cPais>1058</cPais><xPais>Brasil</xPais><fone>9921018300</fone></enderEmit><IE>121773884</IE><CRT>3</CRT></emit><dest><CNPJ>52847783000147</CNPJ><xNome>B S SANTOS COMERCIO ME</xNome><enderDest><xLgr>AV NEWTON BELLO</xLgr><nro>695</nro><xBairro>PARQUE DA INDEPENDENCIA</xBairro><cMun>2105302</cMun><xMun>IMPERATRIZ</xMun><UF>MA</UF><CEP>65906295</CEP><cPais>1058</cPais><xPais>BRASIL</xPais><fone>99988086160</fone></enderDest><indIEDest>1</indIEDest><IE>128308702</IE></dest><det nItem="1"><prod><cProd>446651</cProd><cEAN>7896012879665</cEAN><xProd>FRALDA ADU BIGFRAL ROU MOVIMENT G/XG 7X1</xProd><NCM>96190000</NCM><CEST>2004800</CEST><CFOP>5403</CFOP><uCom>UN</uCom><qCom>16</qCom><vUnCom>17.49</vUnCom><vProd>279.84</vProd><cEANTrib>7896012879665</cEANTrib><uTrib>UN</uTrib><qTrib>16</qTrib><vUnTrib>17.49</vUnTrib><vDesc>16.79</vDesc><indTot>1</indTot></prod><imposto><ICMS><ICMS30><orig>0</orig><CST>30</CST><modBCST>2</modBCST><vBCST>73</vBCST><pICMSST>0</pICMSST><vICMSST>16.79</vICMSST></ICMS30></ICMS><PIS><PISAliq><CST>01</CST><vBC>263.05</vBC><pPIS>1.65</pPIS><vPIS>4.34</vPIS></PISAliq></PIS><COFINS><COFINSAliq><CST>01</CST><vBC>263.05</vBC><pCOFINS>7.60</pCOFINS><vCOFINS>19.99</vCOFINS></COFINSAliq></COFINS></imposto></det><total><ICMSTot><vBC>0</vBC><vICMS>0</vICMS><vICMSDeson>0</vICMSDeson><vFCPUFDest>0</vFCPUFDest><vICMSUFDest>0</vICMSUFDest><vICMSUFRemet>0</vICMSUFRemet><vFCP>0</vFCP><vBCST>73</vBCST><vST>16.79</vST><vFCPST>0</vFCPST><vFCPSTRet>0</vFCPSTRet><vProd>279.84</vProd><vFrete>0</vFrete><vSeg>0</vSeg><vDesc>16.79</vDesc><vII>0</vII><vIPI>0</vIPI><vIPIDevol>0</vIPIDevol><vPIS>4.34</vPIS><vCOFINS>19.99</vCOFINS><vOutro>0</vOutro><vNF>279.84</vNF></ICMSTot></total><transp><modFrete>0</modFrete><vol><qVol>2</qVol><esp>VOLUMES</esp><marca>DIVERSOS</marca><pesoL>6.690</pesoL><pesoB>6.690</pesoB></vol></transp><cobr><fat><nFat>460810</nFat><vOrig>279.84</vOrig><vDesc>0</vDesc><vLiq>279.84</vLiq></fat><dup><nDup>001</nDup><dVenc>2025-05-27</dVenc><vDup>279.84</vDup></dup></cobr><pag><detPag><tPag>14</tPag><vPag>279.84</vPag></detPag></pag><infAdic><infCpl>Pedido: 991608634 CONHECIMENTO: 6825510. PLACA: NMW-2340 MOTORISTA: ANTONIO DA ROCHA FILHO.#Existem 2 volumes VENDEDOR: VANESSA T GOMES REPRESENTACOES.</infCpl></infAdic></infNFe><Signature xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1"/><Reference URI="#NFe21250303520924000107550000004608101991608630"><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/><Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><DigestValue>et59z4KJsC1cVkaeOo/DANUS2i0=</DigestValue></Reference></SignedInfo><SignatureValue>gUXnEDFcTI5ahD2EkfS/p+itfEN5AxrzP3wYzFE9//Fb5OKqubDPgFgJDxhW1YMvD+V3FeJFXqQ8
+Jwp2k6jxS8Nq2aoxqTdalAuLbzPLLrFg4oybSGUY0rpElCxX71B+fbK44SCZULk5hEjUVSSVsq58
+erBQY+T2Fq/UmwfBmCiujukeCL2qf/PPLuy2z4qRbjqpgC09gHfhMeqi1zHEjOBtw+IcdBeNuXXY
+XlM6oAYVt+/q50ecuczx5zdZWjnnO7Njlkxy0z59c5BeOMiD2TVQyiCimPAmCl2hCKDrqshqTOD9
+Sgd3wV31bsktPhkuIQZpAKt9oRQkjf1paocmRQ==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIHVTCCBT2gAwIBAgIIWQwkBRVrEcgwDQYJKoZIhvcNAQELBQAwWTELMAkGA1UEBhMCQlIxEzAR
+BgNVBAoTCklDUC1CcmFzaWwxFTATBgNVBAsTDEFDIFNPTFVUSSB2NTEeMBwGA1UEAxMVQUMgU09M
+VVRJIE11bHRpcGxhIHY1MB4XDTI0MDUxNTIwMTQwMFoXDTI1MDUxNTIwMTQwMFowgfQxCzAJBgNV
+BAYTAkJSMRMwEQYDVQQKEwpJQ1AtQnJhc2lsMQswCQYDVQQIEwJNQTERMA8GA1UEBxMIU2FvIEx1
+aXMxHjAcBgNVBAsTFUFDIFNPTFVUSSBNdWx0aXBsYSB2NTEXMBUGA1UECxMOMzU2MjI0MDYwMDAx
+OTAxHDAaBgNVBAsTE0NlcnRpZmljYWRvIERpZ2l0YWwxGjAYBgNVBAsTEUNlcnRpZmljYWRvIFBK
+IEExMT0wOwYDVQQDEzRJTlZJQ1RBIC0gUFJPRFVUT1MgRkFSTUFDRVVUSUNPUyBMVERBOjAzNTIw
+OTI0MDAwMTA3MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAgYUYOAKm9fOl0v1YpWEM
+uO7s8hV0A+hLGvbMqWOPS5jnH0SWI0qDarSVDdxyu9ComKsUPn5I11FLMNQ+2iDWgXhawslnBg6d
+K00WnRrYhQoxhWCIfnpjNeHZ9Jl1JT9xhJH+047FKB6svtmDm/hYk5wzqPSht95Q5Tq3iGGVUP/N
+nbKcjberLM2X0npBYUUoJokamo6Ra+0bd7VJYq7YZIAYc8UOI0Iw2l8YfCtVPJBDbxso0gzI8HTf
+BxLiDaPkFPcm10YLSyLuhtyDwkRIGvz6wNNwV3Nbq763bRAl2o1XHZRTWcT5IjZL0gAQRRq88k7r
+G/as1Jw0kIQIQXynpQIDAQABo4ICgzCCAn8wCQYDVR0TBAIwADAfBgNVHSMEGDAWgBTFUu0lgAnf
+nILIn0fG3bRfMd25sTBUBggrBgEFBQcBAQRIMEYwRAYIKwYBBQUHMAKGOGh0dHA6Ly9jY2QuYWNz
+b2x1dGkuY29tLmJyL2xjci9hYy1zb2x1dGktbXVsdGlwbGEtdjUucDdiMIG+BgNVHREEgbYwgbOB
+IGNvcnJlYS5jYXJsb3NAZ3J1cG9tYXRldXMuY29tLmJyoCEGBWBMAQMCoBgTFklMU09OIE1BVEVV
+UyBST0RSSUdVRVOgGQYFYEwBAwOgEBMOMDM1MjA5MjQwMDAxMDegOAYFYEwBAwSgLxMtMDYwMzE5
+NjMyMjU4NDAxMzMwNDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwoBcGBWBMAQMHoA4TDDAwMDAw
+MDAwMDAwMDBdBgNVHSAEVjBUMFIGBmBMAQIBJjBIMEYGCCsGAQUFBwIBFjpodHRwOi8vY2NkLmFj
+c29sdXRpLmNvbS5ici9kb2NzL2RwYy1hYy1zb2x1dGktbXVsdGlwbGEucGRmMB0GA1UdJQQWMBQG
+CCsGAQUFBwMCBggrBgEFBQcDBDCBjAYDVR0fBIGEMIGBMD6gPKA6hjhodHRwOi8vY2NkLmFjc29s
+dXRpLmNvbS5ici9sY3IvYWMtc29sdXRpLW11bHRpcGxhLXY1LmNybDA/oD2gO4Y5aHR0cDovL2Nj
+ZDIuYWNzb2x1dGkuY29tLmJyL2xjci9hYy1zb2x1dGktbXVsdGlwbGEtdjUuY3JsMB0GA1UdDgQW
+BBRoW2do2aPxaH1XDNPDR6hLQY3n5zAOBgNVHQ8BAf8EBAMCBeAwDQYJKoZIhvcNAQELBQADggIB
+AAWvLsOX76mgzRv2fNnqp3irLaDKeHQ0vpJxcR9ZdyxX6C3DMTk5H+707nR3TPDGnuQmdC8gVr1v
+7YlK/FTutimoAVoqgRoRG+MFC+XGmoJ1SRcpHD9Oi93qH678sd7xpGX0rHg7akDy7Dd5GV7DYalO
+CwXyVQnQcaOiLnv+qpzN7ptMGRC4jG/c4cNe4Gm6udptHTh06nrbT/ZkWSrsTKbzi2zQviMqxxi7
+yee0YGGGjhQPyvQ9wRFGgQ/AwIXlTAngE3UoC0j4maJnhMX9+CcWzxOM6xe2brHR9l7GhMZfJpGF
+GLia0HJD37MSLkC+PZSJn8H7QOzWPK4QWKUG9BGZ8U6hE9Jz7hT7CGK6eovMDfipo8zEfFPL8Kjf
+qQZMGloEW8VrC6FiGROCEqaGbgYSR8F6rPMZ00G+uFwImIAhuUMWpR3jOLrSa837Da/pJ2x2UWgD
+shGu2Ve/RPRiIDaK+whqHWLpjrhjkMUZ/8XVW6rh0LPEXl7Qsarg78f8oyukt9YOhflrxr1coJjV
+8kFPnkynwcE9yM2MFqESyROYvXEi32XdlRpCzmFdtTqD3Gan2rG4Y310HLrHkxR1CKCJkJjMNvVa
+M8Pcz4TvtdonGmCFq4rPo6hZTg7vUm5juaiZalzPDiNOz1fOHwCqIODIEm5UTfy1/KV5EpNKN05X</X509Certificate></X509Data></KeyInfo></Signature></NFe><protNFe versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe"><infProt Id="ID421250010757815"><tpAmb>1</tpAmb><verAplic>SVAN_2.2.4</verAplic><chNFe>21250303520924000107550000004608101991608630</chNFe><dhRecbto>2025-03-28T10:21:45-03:00</dhRecbto><nProt>421250010757815</nProt><digVal>et59z4KJsC1cVkaeOo/DANUS2i0=</digVal><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe></nfeProc>
